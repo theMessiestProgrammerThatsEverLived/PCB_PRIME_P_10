@@ -71,6 +71,9 @@ Alert message is transmitted via the simulated IoT interface.
 
 **Circuit Diagram**
 
+<img width="1917" height="965" alt="Screenshot 2026-08-05 104146" src="https://github.com/user-attachments/assets/dae56f2a-0f37-42ae-a04a-06c3bd645b71" />
+
+
 
 
 
@@ -81,6 +84,9 @@ Alert message is transmitted via the simulated IoT interface.
 
 
 **Output**
+
+<img width="1917" height="1021" alt="Screenshot 2026-08-05 104204" src="https://github.com/user-attachments/assets/a0b78e0c-21f9-4c43-85a1-3418b3c7a721" />
+
 
 
 
